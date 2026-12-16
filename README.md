@@ -1,1 +1,1 @@
-# honda-seo-command-center.
+# honda-seo-command-center
